@@ -6,7 +6,7 @@
 - MSSV: 2A202603884
 - Lớp:
 - Repo bài nộp: https://github.com/thanhhy98/K5-L3L4-Track2-DAY18-NguyenMinhThanh-2A202603884-Data-Pipelines
-- Commit được nộp:
+- Commit được nộp: 8563a0acb5abbd37d96dfb57c7a0c8e2b2aa6f3
 - Python, hệ điều hành và dependency thực tế: Python 3.14.4; Linux 7.0.0-44-generic x86_64; pytest 8.4.2
 
 ## 2. Tóm tắt cách làm
